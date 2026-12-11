@@ -1,0 +1,133 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    text-align: center;
+    background:
+        linear-gradient(
+            rgba(25, 20, 12, 0.45),
+            rgba(25, 20, 12, 0.45)
+        ),
+        url("../assets/food-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+/* Main container */
+
+.search-container {
+    width: 100%;
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 20px;
+    position: relative;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Search input */
+.search-input {
+    width: 100%;
+    padding: 18px 25px;
+    border: 2px solid #f4a261;
+    border-radius: 50px;
+    outline: none;
+    font-size: 16px;
+    color: #333;
+    background-color: #fffdf8;
+    box-shadow: 0 5px 20px rgba(230, 126, 34, 0.12);
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+/* Input focus */
+.search-input:focus {
+    border-color: #e76f00;
+    box-shadow: 0 5px 22px rgba(231, 111, 0, 0.25);
+}
+
+/* Placeholder */
+.search-input::placeholder {
+    color: #aaa;
+}
+
+/* Results dropdown */
+.results {
+    position: absolute;
+    top: calc(100% - 10px);
+    left: 20px;
+    right: 20px;
+    background: #ffffff;
+    border-radius: 18px;
+    margin-top: 5px;
+    padding: 10px;
+    max-height: 350px;
+    overflow-y: auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    z-index: 100;
+}
+
+/* Individual recipe */
+.results div {
+    padding: 13px 18px;
+    margin: 5px 0;
+    border-radius: 12px;
+    color: #444;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.results div:hover {
+    background-color: #fff0dc;
+    color: #e76f00;
+    padding-left: 25px;
+}
+
+/* Scrollbar */
+.results::-webkit-scrollbar {
+    width: 6px;
+}
+
+.results::-webkit-scrollbar-thumb {
+    background: #f4a261;
+    border-radius: 10px;
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+    .search-container {
+        max-width: 90%;
+        margin: 35px auto;
+        padding: 10px;
+    }
+
+    .search-input {
+        padding: 15px 20px;
+        font-size: 15px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .search-container {
+        max-width: 100%;
+        margin: 25px auto;
+        padding: 12px;
+    }
+
+    .search-input {
+        padding: 13px 18px;
+        font-size: 14px;
+    }
+
+    .results {
+        max-height: 220px;
+    }
+
+    .results div {
+        font-size: 14px;
+        padding: 11px;
+    }
+}
